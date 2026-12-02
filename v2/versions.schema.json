@@ -643,6 +643,12 @@
                             "minimum": 0,
                             "maximum": 255,
                             "multipleOf": 1
+                          },
+                          "team": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 248,
+                            "multipleOf": 8
                           }
                         },
                         "additionalProperties": false
@@ -689,6 +695,12 @@
                             "minimum": 0,
                             "maximum": 504,
                             "multipleOf": 8
+                          },
+                          "shortName": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 504,
+                            "multipleOf": 8
                           }
                         },
                         "required": [
@@ -721,14 +733,26 @@
                           "uid": {
                             "type": "integer",
                             "minimum": 0,
-                            "maximum": 252,
+                            "maximum": 508,
                             "multipleOf": 4
                           },
                           "name": {
                             "type": "integer",
                             "minimum": 0,
-                            "maximum": 248,
+                            "maximum": 504,
                             "multipleOf": 8
+                          },
+                          "nation": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 504,
+                            "multipleOf": 8
+                          },
+                          "tier": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 511,
+                            "multipleOf": 1
                           }
                         },
                         "required": [
@@ -1475,6 +1499,12 @@
                             "minimum": 0,
                             "maximum": 255,
                             "multipleOf": 1
+                          },
+                          "team": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 248,
+                            "multipleOf": 8
                           }
                         },
                         "required": [
@@ -1525,6 +1555,12 @@
                             "minimum": 0,
                             "maximum": 504,
                             "multipleOf": 8
+                          },
+                          "shortName": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 504,
+                            "multipleOf": 8
                           }
                         },
                         "required": [
@@ -1557,14 +1593,26 @@
                           "uid": {
                             "type": "integer",
                             "minimum": 0,
-                            "maximum": 252,
+                            "maximum": 508,
                             "multipleOf": 4
                           },
                           "name": {
                             "type": "integer",
                             "minimum": 0,
-                            "maximum": 248,
+                            "maximum": 504,
                             "multipleOf": 8
+                          },
+                          "nation": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 504,
+                            "multipleOf": 8
+                          },
+                          "tier": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 511,
+                            "multipleOf": 1
                           }
                         },
                         "required": [
