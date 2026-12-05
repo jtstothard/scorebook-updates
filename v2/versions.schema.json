@@ -847,6 +847,121 @@
                       "club"
                     ],
                     "additionalProperties": false
+                  },
+                  "searchList": {
+                    "type": "object",
+                    "properties": {
+                      "sessionType": {
+                        "type": "integer",
+                        "minimum": 4096,
+                        "maximum": 1073741823,
+                        "multipleOf": 8
+                      },
+                      "session": {
+                        "type": "object",
+                        "properties": {
+                          "vector": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 504,
+                            "multipleOf": 8
+                          }
+                        },
+                        "required": [
+                          "vector"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "person": {
+                        "type": "object",
+                        "properties": {
+                          "uid": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 124,
+                            "multipleOf": 4
+                          }
+                        },
+                        "required": [
+                          "uid"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "filter": {
+                        "type": "object",
+                        "properties": {
+                          "transferType": {
+                            "type": "integer",
+                            "minimum": 4096,
+                            "maximum": 1073741823,
+                            "multipleOf": 8
+                          },
+                          "loanType": {
+                            "type": "integer",
+                            "minimum": 4096,
+                            "maximum": 1073741823,
+                            "multipleOf": 8
+                          },
+                          "rule": {
+                            "type": "object",
+                            "properties": {
+                              "values": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 120,
+                                "multipleOf": 8
+                              },
+                              "inUse": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 124,
+                                "multipleOf": 4
+                              },
+                              "live": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 127,
+                                "multipleOf": 1
+                              }
+                            },
+                            "required": [
+                              "values",
+                              "inUse",
+                              "live"
+                            ],
+                            "additionalProperties": false
+                          },
+                          "band": {
+                            "type": "object",
+                            "properties": {
+                              "band": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 60,
+                                "multipleOf": 4
+                              }
+                            },
+                            "required": [
+                              "band"
+                            ],
+                            "additionalProperties": false
+                          }
+                        },
+                        "required": [
+                          "transferType",
+                          "loanType",
+                          "rule",
+                          "band"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "sessionType",
+                      "session",
+                      "person"
+                    ],
+                    "additionalProperties": false
                   }
                 },
                 "required": [
@@ -1707,6 +1822,121 @@
                       "club"
                     ],
                     "additionalProperties": false
+                  },
+                  "searchList": {
+                    "type": "object",
+                    "properties": {
+                      "sessionType": {
+                        "type": "integer",
+                        "minimum": 4096,
+                        "maximum": 1073741823,
+                        "multipleOf": 8
+                      },
+                      "session": {
+                        "type": "object",
+                        "properties": {
+                          "vector": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 504,
+                            "multipleOf": 8
+                          }
+                        },
+                        "required": [
+                          "vector"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "person": {
+                        "type": "object",
+                        "properties": {
+                          "uid": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 124,
+                            "multipleOf": 4
+                          }
+                        },
+                        "required": [
+                          "uid"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "filter": {
+                        "type": "object",
+                        "properties": {
+                          "transferType": {
+                            "type": "integer",
+                            "minimum": 4096,
+                            "maximum": 1073741823,
+                            "multipleOf": 8
+                          },
+                          "loanType": {
+                            "type": "integer",
+                            "minimum": 4096,
+                            "maximum": 1073741823,
+                            "multipleOf": 8
+                          },
+                          "rule": {
+                            "type": "object",
+                            "properties": {
+                              "values": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 120,
+                                "multipleOf": 8
+                              },
+                              "inUse": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 124,
+                                "multipleOf": 4
+                              },
+                              "live": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 127,
+                                "multipleOf": 1
+                              }
+                            },
+                            "required": [
+                              "values",
+                              "inUse",
+                              "live"
+                            ],
+                            "additionalProperties": false
+                          },
+                          "band": {
+                            "type": "object",
+                            "properties": {
+                              "band": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 60,
+                                "multipleOf": 4
+                              }
+                            },
+                            "required": [
+                              "band"
+                            ],
+                            "additionalProperties": false
+                          }
+                        },
+                        "required": [
+                          "transferType",
+                          "loanType",
+                          "rule",
+                          "band"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "sessionType",
+                      "session",
+                      "person"
+                    ],
+                    "additionalProperties": false
                   }
                 },
                 "required": [
@@ -1844,5 +2074,5 @@
   ],
   "additionalProperties": false,
   "title": "Version list, format 2",
-  "description": "The signed content of v2/versions.json: format 1 with an optional live.managed section for the human manager's club and its budgets. Every object is closed. The app also refuses everything it refuses in format 1, a managed slot that overlaps a record slot, and a finance record without its pointer."
+  "description": "The signed content of v2/versions.json: format 1 with two optional sections of live, managed (the human manager's club and its budgets) and searchList (the list a Player Database search ended with, and the rules it was made with). Every object is closed. The app also refuses everything it refuses in format 1, a managed slot that overlaps a record slot, a finance record without its pointer, a search list's vector header that would end outside its object, and two of the search list's type words that are the same."
 }
