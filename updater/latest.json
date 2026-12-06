@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "pub_date": "2026-12-06T06:22:29.559Z",
+  "notes": "",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.2.0/Scorebook.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q1JTZnlTajNsK0NkRWNNWEtTemtjS0hFdndDMm91SWdMZHdwTitUQWtJWUtoZUhMMWNoRWFML013SFV0OG5Xb0M4NnRXM3Q0MFd0Z3B1ZzlTdUdDakFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM3OTYwCWZpbGU6U2NvcmVib29rLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMAoxeUN6Qm03T0xjMWV6YXpmWWZIM1VpY0xHVUVvUm5vOTJ3dlhPTzZOQk9WVExhRFl0MlhOSUtseWw3WkY4L1NVWHk4bmpXZVFIRDdoaWdvVmkyZHpDQT09Cg==",
+      "size": 46388102
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.2.0/Scorebook_0.2.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q1JzMFRTMS83Z0g2YS9CaU1uOFhVK2RJTGFNbjh4L3JoZWhUY09VRFhLWk4yNlJ4Yjgza3pHYzdGWUkwdDExcS9TVm5ZdE5hYUdEUXBtTTFjOWErZlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTM4MTQ2CWZpbGU6U2NvcmVib29rXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApTV1doTVNJOTY2N05VdDQwUWEwVWEweHNwZlFvdzk0M3B4dU02bHR4b1JOVnJvOWlSVE4xdHNPWEtRY1d6NHAxMHU1WWJidjVwaXBpdGdTelZoK2RBQT09Cg==",
+      "size": 31353973
+    }
+  }
+}
