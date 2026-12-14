@@ -1,17 +1,17 @@
 {
-  "version": "0.3.3",
-  "pub_date": "2026-12-14T01:46:03.949Z",
+  "version": "0.3.4",
+  "pub_date": "2026-12-14T13:19:42.377Z",
   "notes": "",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.3.3/Scorebook.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q2VEQ0NkRWQwaUdaU2VwWHFGR1BkbHdHY1J2dFZuRVAvK1RJeEtTVkJOY1hHcmh2cm4wWVlkejZvWFFQV2tRZkFoMFRCVGRpUWlOakZaL095SGR4SFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjEyNzYzCWZpbGU6U2NvcmVib29rLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMwpWa285MG13b0Z5MjhDWWtpamY3ZitTLzd3anU3ZXBTK1pEUjJ4eHR6Nzl3N2E2TTIreHJWUFg0RjJLZVpYSE4ycnNyRTBGSDA3RGczMUVKZ09zZm1BQT09Cg==",
-      "size": 8760528
+      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.3.4/Scorebook.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q1hJY0M2NGRrNWROQW1lb2hvTHpnVXFsY0Z2TGlzdVl3c2Y3cmhYbE5LVjVzTjRqbGpqODFMbEtMOFhZRnZ2c2laUW0vcHZmQWg5dlJ6VkNVV01ab3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU0MzgyCWZpbGU6U2NvcmVib29rLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNApTc29pV0tkeFNxcUhwN3kxcy9kUjI2dEFISE9pOE1qanpDSEFlMlJjZ3A2dXVERmZ0eVFIaE9FYVUrczJTa1VodC9WR2FES0ZNclBnOUpGYURrV0hCUT09Cg==",
+      "size": 8763296
     },
     "windows-x86_64": {
-      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.3.3/Scorebook_0.3.3_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q2ZnNm1ObUtVNmVVMFJJM2ZGUXBHM3JsaWlEamk2QUhkcWdrZ2FReTJzQ09neit0UFYyc25kbVVKeUlxdFM1ekdkZnZvdGhrYllMM1VWYkhTcnhhWEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjA4OTU0CWZpbGU6U2NvcmVib29rXzAuMy4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuMwpFVzduaFVpcjI5bStvZDZoYmtYYkc2MVlZOWtoZ2dPdTRLS2ROSEYxdVozM1VGQkZTclI4c0oxWGxvWm9jMFRwVnJVbG5pNk5BUW1ITS82MFVsbVZCUT09Cg==",
-      "size": 6132302
+      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.3.4/Scorebook_0.3.4_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q1NoMjJQT2poOHExWHUxQ2RHSGdsYXo0Y2tVdDIyOVFEZUtxanJ6V1l3QXozQmhPOEZlNjNlZEQvOTRVTjVrZVQ1VmR6L0VVVUROM2RuYSsxdTAzMkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjUzMTE4CWZpbGU6U2NvcmVib29rXzAuMy40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNAplcVk1YXpQVzJ4dHordzJlVmR3a0FxaEpwWTNTYVJpb21aNm5RMjFLWmwzL21rTVNGNy9OSEJMTlFiNDZseG9NRUkvaUNkVWxNd2xwMUR1c1V0Y3lCUT09Cg==",
+      "size": 6131398
     }
   }
 }
