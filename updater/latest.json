@@ -1,17 +1,17 @@
 {
-  "version": "0.3.6",
-  "pub_date": "2026-12-16T10:45:19.826Z",
-  "notes": "",
+  "version": "0.3.7",
+  "pub_date": "2026-12-16T15:00:36.684Z",
+  "notes": "# Multiplayer save fix\n\nWhen you opened a shared FM27 save, Scorebook could leave your club blank even after you chose your manager. It now checks which club owns your team. Managers with the same name are also easier to tell apart.\n\nIf your club was missing, choose **Read the save file** and open the same save again. If Scorebook can match your manager to the open career, it can fill in the missing club. It keeps any club you chose yourself and leaves it blank if you cleared it.\n\nOlder readings may have too little information to distinguish managers, especially if two have the same name. If you chose your club manually in an older shared save with an unnamed manager, you may need to start a separate career. If Scorebook can’t match your choice, you can keep the reading as a separate career or cancel. The original career stays as it was.\n\nScorebook skips automatic shortlist imports from shared saves because it can’t reliably tell which lists belong to you.\n\nThis fix applies to save files. Reading a running game while hosting uses a separate reader.",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.3.6/Scorebook.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q2JnOCtMR0pKd1RWaWl5S3QvY3VRWjJ1WEJ6U0hiVXpHVithWXpPRXpEaGFuSWN1ZlpNcGg2ZU5CWGZ2bFpLRE9PZkdZaXdoL0lMUHVqMWRpQ2pkY0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE2NzE4CWZpbGU6U2NvcmVib29rLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNgo4RitHVGdtVmtia1MvYnJhZmJ0RnRlRE95bDM2a2dJWU1welE2ZW5XNzRJR0VPeXQybk5yVnRDMDFpVm90MXpkb3k4QWpLMmt0R2ZMbGJkQi9sbmpBZz09Cg==",
-      "size": 8761506
+      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.3.7/Scorebook.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q1Z5VHZDNFlZckZiMXdZSk4zK1k0MkVmR0tMWDNVRFNUTnozOElqdUtFUzJsV0hmdkJPMkNib240ZjdJRUVsU2ZGRkpZMGNtZFNjdVJqVE5RYWd0OXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMzMjM2CWZpbGU6U2NvcmVib29rLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNwpUNjRtOHVlNXpTVkdLeWZkTEw2TEczb014ZTAxdnhKajZMZXZ3ajNzSFB5UGNMcXdZU1RIWVUrbndzSlQxZ2FNRzhITCtaVEpFZ1drL29acW1aOERDdz09Cg==",
+      "size": 8771766
     },
     "windows-x86_64": {
-      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.3.6/Scorebook_0.3.6_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q2VhZkRhNkJlS3d0TUwzWWU0U2taMVEvZUc2YjBMTHRMQ2d5a3EvdlVLKzBOUzVUVGE4K2ZNSldTa25IZVh0ZUNzWU1MTVY5L2l2NGFEY3hxbURrZ0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE3OTE4CWZpbGU6U2NvcmVib29rXzAuMy42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNgpIRHpOTlJJMmZtdWhpY3FrZnYwQStKdUpqUk5BUWwyODBhYUNBOTZveURjMWZKREJDaDlnNy93R09nV2JUV000ZXE1OURwSXNLUWtHYmQ5djE1RHNDdz09Cg==",
-      "size": 6132543
+      "url": "https://github.com/jtstothard/scorebook/releases/download/v0.3.7/Scorebook_0.3.7_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWHVPdlhLaXA4Q2QxTDBrU3owd0s4OVdkNXQ0NkNkTVYxSi9CSFhDcDI4TlNERDBLVXYweHF5SC9ZbTNWT3JnYkdseXhONDkwbzFLM0U4bnBBcFNaNVBpZThDWkxSZVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMzMDA5CWZpbGU6U2NvcmVib29rXzAuMy43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNwp4S2F2S3FzWTE2MTdORUxoME1uZmtkWkhINlhoU3Q3Ti83MEUyYWNmeGxYb0hUZ2UxTGxObVdMVXMwRk9sZ2dHcFdqS080VnBSTUZmdEpMWkR4T2ZBQT09Cg==",
+      "size": 6137396
     }
   }
 }
